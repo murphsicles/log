@@ -1,0 +1,10 @@
+[package]
+name = "@std/log"
+version = "0.4.29"
+description = "Logging facade for Zeta — log!, error!, warn!, info!, debug!, trace! macros"
+license = "MIT"
+repository = "https://github.com/murphsicles/log"
+readme = "README.md"
+
+[fmt]
+style = "zeta-strict"
